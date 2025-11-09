@@ -1,0 +1,4 @@
+INTEIRO x = 10;
+STRING nome = "Alexandre";
+BOOLEANO ativo = VERDADEIRO;
+INTEIRO idade;

@@ -1,0 +1,12 @@
+// TESTE: EXPRESSÕES DE COMPARAÇÃO
+INTEIRO x = 10;
+INTEIRO y = 5;
+BOOLEANO resultado = FALSO;
+
+// Todos os operadores de comparação
+resultado = (x == 10);   // Igualdade: VERDADEIRO
+resultado = (x != 5);    // Diferença: VERDADEIRO
+resultado = (x > y);     // Maior que: VERDADEIRO
+resultado = (y < x);     // Menor que: VERDADEIRO
+resultado = (x >= 10);   // Maior ou igual: VERDADEIRO
+resultado = (y <= 5);    // Menor ou igual: VERDADEIRO

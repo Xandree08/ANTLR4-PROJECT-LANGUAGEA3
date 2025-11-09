@@ -1,0 +1,1 @@
+(programa (declaracao (tipo INTEIRO) x = (expressao 10)) ; (declaracao (tipo STRING) nome = (expressao "Alexandre")) ; (declaracao (tipo BOOLEANO) ativo = (expressao VERDADEIRO)) ; (declaracao (tipo INTEIRO) idade) ; <EOF>)

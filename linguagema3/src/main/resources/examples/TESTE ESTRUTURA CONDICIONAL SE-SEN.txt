@@ -1,0 +1,23 @@
+// TESTE: ESTRUTURA CONDICIONAL SE-SENAO
+INTEIRO nota = 85;
+STRING resultado = "";
+
+SE (nota >= 90) ENTAO {
+    resultado = "Excelente";
+} SENAO {
+    SE (nota >= 70) ENTAO {
+        resultado = "Bom";
+    } SENAO {
+        resultado = "Insuficiente";
+    }
+}
+
+// Condicional simples
+BOOLEANO chovendo = VERDADEIRO;
+STRING acao = "";
+
+SE (chovendo == VERDADEIRO) ENTAO {
+    acao = "Levar guarda-chuva";
+} SENAO {
+    acao = "Passear no parque";
+}

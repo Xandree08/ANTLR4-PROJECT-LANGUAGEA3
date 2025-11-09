@@ -1,0 +1,14 @@
+// TESTE: EXPRESSÕES ARITMÉTICAS - TODAS AS OPERAÇÕES
+INTEIRO a = 15;
+INTEIRO b = 4;
+INTEIRO resultado = 0;
+
+// Operações básicas
+resultado = a + b;    // Soma: 19
+resultado = a - b;    // Subtração: 11
+resultado = a * b;    // Multiplicação: 60
+resultado = a / b;    // Divisão: 3
+resultado = a % b;    // Resto: 3
+
+// Expressão complexa com precedência
+INTEIRO calculo = (a + b) * 2 - (a / b);

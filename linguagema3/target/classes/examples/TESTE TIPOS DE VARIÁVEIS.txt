@@ -1,0 +1,11 @@
+// Declaração com Atributos
+
+INTEIRO idade = 25;
+STRING nome = "João";
+BOOLEANO ativo = VERDADEIRO;
+
+// Declarações simples 
+
+INTEIRO contador;
+STRING mensagem;
+BOOLEANO flag;
